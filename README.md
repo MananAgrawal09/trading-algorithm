@@ -122,7 +122,8 @@ FOR 5 MIN:
 
 FOR 1 MONTH:
 
-<img width="694" height="240" alt="image" src="https://github.com/user-attachments/assets/5df496a7-ec0f-4359-9d5f-456404ec7ebe" />
+<img width="694" height="240" alt="output1d" src="https://github.com/user-attachments/assets/96598c2d-fd63-4684-8025-4e4304787cb9" />
+
 
 ### Live Chart Example
 
@@ -130,23 +131,19 @@ Price + 5-DMA + 20-DMA with crossover markers.
 
 FOR 1 MIN INTERVAL:
 
-![Graph Example](examples/demo1.gif)
-
-FOR 5 MIN INTERVAL:
-
-![Graph Example2](examples/demo5.gif)
+![Graph Example](examples/demo1mcrossover.gif)
 
 FOR 15 MIN INTERVAL:
 
-![Graph Example3](examples/demo6.gif)
+![Graph Example3](examples/demo15mgraph.gif)
 
 FOR 1 DAY INTERVAL:
 
-<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/b0536b14-30ae-473a-a79a-69db0f8c3882" />
+<img width="959" height="503" alt="1dtakeprofit" src="https://github.com/user-attachments/assets/d0b8aec3-b3e7-4aa8-bc7a-f939fe6c2a20" />
 
 FOR 1 MONTH INTERVAL:
 
-<img width="960" height="460" alt="image" src="https://github.com/user-attachments/assets/30d78efd-e37e-4cf3-ac43-5a144ff06404" />
+<img width="959" height="506" alt="1mograph" src="https://github.com/user-attachments/assets/778fcfab-e24f-4d82-8265-1ce6bd2f216b" />
 
 ## Technologies Used
 Python
