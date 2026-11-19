@@ -112,13 +112,13 @@ The graph refreshes every 60 seconds without restarting the program.
 
 ### Example Input
 
-![Example Input](examples/inputexample.gif)
+![Example Input](examples/demo15minput.gif)
 
 ## Example Output
 ### Console (Real-Time Updates):
 FOR 5 MIN:
 
-<img src="examples/consoledemo.gif" height="350">
+<img src="examples/5moutputdemo.gif" height="350">
 
 FOR 1 MONTH:
 
