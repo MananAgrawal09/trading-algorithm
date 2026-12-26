@@ -145,6 +145,9 @@ FOR 1 MONTH INTERVAL:
 
 <img width="959" height="506" alt="1mograph" src="https://github.com/user-attachments/assets/778fcfab-e24f-4d82-8265-1ce6bd2f216b" />
 
+## Back-Testing and Performance Evaluation
+The algorithm was backtested on five years of historical market data across five major NSE-listed companies, processing 6,180 daily price observations and simulating 381 completed trades. Using a 5-day and 20-day SMA crossover strategy with a target risk-reward ratio of 1:2, the system achieved a win rate of 36.75%.
+
 ## Technologies Used
 Python
 
